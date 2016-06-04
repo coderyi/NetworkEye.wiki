@@ -4,5 +4,5 @@
 > **[App Store Download here](https://itunes.apple.com/app/id1003765407)**
 
 > ##BanTang#
-> lcddhr自己写的仿照半塘的app. - [source code](https://github.com/lcddhr/BanTang)_
+> _lcddhr自己写的仿照半塘的app. - [source code](https://github.com/lcddhr/BanTang)_
  
