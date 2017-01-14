@@ -8,7 +8,6 @@
 > _一个无后端待办事项应用，数据用LeanCloud进行同步. - [source code](https://github.com/Seanwong933/TO-DO)_
  
 
-https://github.com/Seanwong933/TO-DO
 > ##BanTang#
 > _lcddhr自己写的仿照半塘的app. - [source code](https://github.com/lcddhr/BanTang)_
  
