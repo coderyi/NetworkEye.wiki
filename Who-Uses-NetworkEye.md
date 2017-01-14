@@ -3,8 +3,9 @@
 > 
 > **[App Store Download here](https://itunes.apple.com/app/id1003765407)**
 
+
 > ##TO-DO##
-> 一个无后端待办事项应用，数据用LeanCloud进行同步. - [source code](https://github.com/Seanwong933/TO-DO)_
+> _一个无后端待办事项应用，数据用LeanCloud进行同步. - [source code](https://github.com/Seanwong933/TO-DO)_
  
 
 https://github.com/Seanwong933/TO-DO
